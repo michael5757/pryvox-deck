@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+[package]
+license="GPL-3.0-or-later"
+description="Windows system monitor for 3.5-inch TURZX USB displays (480 x 320)"
+name="PryvoxDeck"
+version="1.1.0"
+edition="2021"
+[dependencies]
+windows={version="0.58",features=["Win32_Media_Audio_Endpoints","Win32_System_Com","Win32_NetworkManagement_IpHelper","Win32_NetworkManagement_Ndis","Win32_Networking_WinSock","Win32_Devices_Communication","Win32_Storage_FileSystem","Win32_System_IO","Win32_System_Memory","Win32_System_SystemInformation","Win32_System_Ioctl","Win32_Security","Win32_UI_Shell","Win32_UI_WindowsAndMessaging","Win32_Graphics_Gdi","Win32_System_LibraryLoader","Win32_System_Threading","Win32_System_Registry"]}
+[profile.release]
+lto=true
+codegen-units=1
+panic="abort"
+strip=true
+opt-level="s"

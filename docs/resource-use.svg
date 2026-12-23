@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="832" height="388" viewBox="0 0 832 388" role="img" aria-labelledby="title desc">
+<title id="title">Monitor resource use on one Windows PC</title>
+<desc id="desc">Pryvox Deck used 16.20 MiB of RAM and 0.0085% CPU. TURZX UsbMonitor used 124.56 MiB and 0.405% CPU in a separate run. Each measure has its own linear scale.</desc>
+<rect x="1" y="1" width="830" height="386" rx="16" fill="#101927" stroke="#30405a"/>
+<path stroke="#30405a" d="M28 194H804"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#f3f7ff">
+<g transform="translate(0 0)">
+<text x="30" y="48" font-size="26" font-weight="700">Memory</text>
+<text x="151" y="47" font-size="18" fill="#adbbcf">Working set</text>
+<text x="802" y="48" text-anchor="end" font-size="22" font-weight="600" fill="#54dfca">87% less RAM</text>
+<text x="30" y="100" font-size="19" font-weight="500">Pryvox Deck</text>
+<rect x="230" y="84" width="440" height="18" rx="4" fill="#233044"/>
+<rect x="230" y="84" width="57.225" height="18" rx="4" fill="#54dfca"/>
+<text x="802" y="100" text-anchor="end" font-size="20" font-weight="600">16.20 MiB</text>
+<text x="30" y="150" font-size="19" font-weight="500">TURZX UsbMonitor</text>
+<rect x="230" y="134" width="440" height="18" rx="4" fill="#233044"/>
+<rect x="230" y="134" width="440.000" height="18" rx="4" fill="#8496af"/>
+<text x="802" y="150" text-anchor="end" font-size="20" font-weight="600">124.56 MiB</text>
+</g>
+<g transform="translate(0 194)">
+<text x="30" y="48" font-size="26" font-weight="700">CPU</text>
+<text x="100" y="47" font-size="18" fill="#adbbcf">Share of total capacity</text>
+<text x="802" y="48" text-anchor="end" font-size="22" font-weight="600" fill="#a1baff">98% less CPU</text>
+<text x="30" y="100" font-size="19" font-weight="500">Pryvox Deck</text>
+<rect x="230" y="84" width="440" height="18" rx="4" fill="#233044"/>
+<rect x="230" y="84" width="9.235" height="18" rx="4" fill="#a1baff"/>
+<text x="802" y="100" text-anchor="end" font-size="20" font-weight="600">0.0085%</text>
+<text x="30" y="150" font-size="19" font-weight="500">TURZX UsbMonitor</text>
+<rect x="230" y="134" width="440" height="18" rx="4" fill="#233044"/>
+<rect x="230" y="134" width="440.000" height="18" rx="4" fill="#8496af"/>
+<text x="802" y="150" text-anchor="end" font-size="20" font-weight="600">0.405%</text>
+</g>
+</g></svg>
